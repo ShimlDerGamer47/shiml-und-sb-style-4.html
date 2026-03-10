@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="Img Ordner/Website Icon Ordner/Logo Overlay 1.1.png"
+    />
+    <title>[ Twitch ] SDG47 - Spotify &amp; YT Musik - Style 4</title>
+    <link rel="stylesheet" href="sdg47-spotify-&-youtube-widget-style-4.css" />
+    <style></style>
+    <script
+      type="text/javascript"
+      src="https://unpkg.com/@streamerbot/client/dist/streamerbot-client.js"
+    ></script>
+    <script defer src="sdg47-spotify-&-youtube-widget-style-4.js"></script>
+  </head>
+  <body>
+    <div id="mainContainerId" class="main-container">
+      <div id="subContainerId" class="sub-contianer">
+        <!-- Layer 1: Gradient pill background -->
+        <div id="mainBackgroundContainerId" class="main-background-container">
+          <div
+            id="subBackgroundContainerId"
+            class="sub-background-contianer"
+          ></div>
+        </div>
+
+        <!-- Layer 2: Blur overlay -->
+        <div id="mainBlurContainerId" class="main-blur-container">
+          <div id="subBlurContainerId" class="sub-blur-container"></div>
+        </div>
+
+        <!-- Layer 3: Visualizer bars (background) -->
+        <div id="mainVisualizerContainerId" class="main-visualizer-container">
+          <div
+            id="subVisualizerContainerId"
+            class="sub-visualizer-container"
+          ></div>
+        </div>
+
+        <!-- Layer 4: Controls -->
+        <div id="mainControlContainerId" class="main-control-container">
+          <!-- Platform icon -->
+          <div id="musicIconContainerId" class="music-icon-container">
+            <div
+              id="backgroundColorContainerId"
+              class="background-color-container"
+            >
+              <img
+                width="960"
+                height="960"
+                id="musicIconId"
+                src="Img Ordner/Icon Img Ordner/Spotify Icon Ordner/LogosSpotifyIcon.png"
+                alt="Music Icon"
+                class="music-icon"
+                loading="eager"
+              />
+            </div>
+          </div>
+
+          <!-- Song – Artist text -->
+          <div id="songArtistContainerId" class="song-artist-container">
+            <h1 id="songArtistHOneId" class="song-artist-h-one"></h1>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
